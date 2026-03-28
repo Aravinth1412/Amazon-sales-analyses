@@ -53,7 +53,8 @@ This project analyzes Amazon sales data to extract meaningful business insights 
 
 ##  Dashboard
 
-(Add your Power BI dashboard screenshot here)
+<img width="1920" height="955" alt="image" src="https://github.com/user-attachments/assets/7071decb-47b3-42a9-b631-5a2c133f33b5" />
+
 
 ---
 
